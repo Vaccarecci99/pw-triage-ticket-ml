@@ -1,0 +1,401 @@
+id,title,body,category,priority
+210,Login non funzionante,Il sistema restituisce errore 500 quando provo a confermare l'ordine 1153. È bloccante e urgente.,Tecnico,alta
+281,Richiesta catalogo aggiornato,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,bassa
+34,Nota di credito per fattura 3060,L'importo della fattura 3060 sembra errato: risultano 3993 euro invece di quanto previsto.,Amministrazione,bassa
+211,App mobile in crash,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+94,Nota di credito per fattura 4443,"La fattura dell'ordine 4443 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+85,Rimborso richiesto per ordine 2776,Richiedo la nota di credito per la fattura 2776 perché c'è una contestazione sull'importo.,Amministrazione,media
+330,Modifica ordine in corso 4533,Vorrei ricevere un preventivo per 20 unità del prodotto codice ABC661.,Commerciale,media
+95,Rimborso richiesto per ordine 6279,L'importo della fattura 6279 sembra errato: risultano 3722 euro invece di quanto previsto.,Amministrazione,media
+267,Errore sistema ordini,"Il sito web non si carica da stamattina, ricevo timeout continui. Sembra down.",Tecnico,alta
+127,Sollecito pagamento fattura 6111,"La fattura dell'ordine 6111 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+10,Nota di credito per fattura 2291,L'importo della fattura 2291 sembra errato: risultano 3062 euro invece di quanto previsto.,Amministrazione,bassa
+362,Richiesta catalogo aggiornato,Vorrei ricevere un preventivo per 100 unità del prodotto codice ABC630.,Commerciale,media
+57,Sollecito pagamento fattura 2113,Non ho ricevuto la fattura relativa all'ordine 2113. Potete rinviarla?,Amministrazione,bassa
+73,Nota di credito per fattura 3442,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 3442 (P.IVA e intestazione)?",Amministrazione,bassa
+133,Rimborso richiesto per ordine 8135,Richiedo la nota di credito per la fattura 8135 perché c'è una contestazione sull'importo.,Amministrazione,media
+43,Richiesta fattura ordine 8749,"La fattura dell'ordine 8749 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+279,Tempi di consegna ordine 4460,Devo modificare l'ordine 4460 aggiungendo altri 20 articoli. È possibile?,Commerciale,media
+377,Richiesta catalogo aggiornato,Devo modificare l'ordine 6286 aggiungendo altri 500 articoli. È possibile?,Commerciale,media
+232,Database non risponde,"Il sito web non si carica da stamattina, ricevo timeout continui. Sembra down.",Tecnico,alta
+386,Richiesta catalogo aggiornato,Il prodotto ABC308 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,bassa
+78,Sollecito pagamento fattura 1406,"La fattura dell'ordine 1406 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+16,Problema pagamento ordine 7216,"La fattura dell'ordine 7216 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+392,Modifica ordine in corso 6123,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,media
+272,Richiesta catalogo aggiornato,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,bassa
+1,Problema pagamento ordine 2824,L'importo della fattura 2824 sembra errato: risultano 2353 euro invece di quanto previsto.,Amministrazione,media
+397,Modifica ordine in corso 3194,Devo modificare l'ordine 3194 aggiungendo altri 50 articoli. È possibile?,Commerciale,media
+115,Sollecito pagamento fattura 8999,Non ho ricevuto la fattura relativa all'ordine 8999. Potete rinviarla?,Amministrazione,bassa
+226,Errore sistema ordini,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,media
+263,Errore 500 durante checkout,Il sistema restituisce errore 500 quando provo a confermare l'ordine 1842. È bloccante e urgente.,Tecnico,alta
+105,Sollecito pagamento fattura 9270,L'importo della fattura 9270 sembra errato: risultano 4588 euro invece di quanto previsto.,Amministrazione,bassa
+396,Richiesta preventivo prodotto ABC649,"Mi servono i tempi di consegna stimati per l'ordine 8710, potete aggiornarmi?",Commerciale,media
+194,Database non risponde,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+262,Timeout durante pagamento,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+58,Nota di credito per fattura 5033,Non ho ricevuto la fattura relativa all'ordine 5033. Potete rinviarla?,Amministrazione,bassa
+233,Sito web non carica,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+117,Richiesta fattura ordine 8657,Il pagamento per l'ordine 8657 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+114,Nota di credito per fattura 7865,L'importo della fattura 7865 sembra errato: risultano 4573 euro invece di quanto previsto.,Amministrazione,bassa
+343,Richiesta preventivo prodotto ABC400,È possibile applicare uno sconto per un ordine di 10 pezzi del prodotto ABC400?,Commerciale,media
+159,Database non risponde,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+142,Errore sistema ordini,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,media
+382,Modifica ordine in corso 5336,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,media
+56,Richiesta fattura ordine 9320,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 9320 (P.IVA e intestazione)?",Amministrazione,bassa
+77,Problema pagamento ordine 3532,Il pagamento per l'ordine 3532 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+26,Rimborso richiesto per ordine 1188,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 1188 (P.IVA e intestazione)?",Amministrazione,media
+83,Verifica stato fattura 9346,Non ho ricevuto la fattura relativa all'ordine 9346. Potete rinviarla?,Amministrazione,media
+383,Tempi di consegna ordine 1496,Vorrei cancellare urgentemente l'ordine 1496 entro oggi. Serve conferma immediata.,Commerciale,alta
+149,Errore 500 durante checkout,"Il sito web non si carica da stamattina, ricevo timeout continui. Sembra down.",Tecnico,alta
+182,Login non funzionante,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,bassa
+23,Problema pagamento ordine 2489,"La fattura dell'ordine 2489 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+174,Sito web non carica,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+47,Verifica stato fattura 8350,Il pagamento per l'ordine 8350 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+322,Informazioni su disponibilità prodotto ABC391,Devo modificare l'ordine 9452 aggiungendo altri 10 articoli. È possibile?,Commerciale,media
+339,Tempi di consegna ordine 1266,Il prodotto ABC907 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+71,Nota di credito per fattura 5291,"La fattura dell'ordine 5291 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+375,Richiesta preventivo prodotto ABC543,È possibile applicare uno sconto per un ordine di 20 pezzi del prodotto ABC543?,Commerciale,media
+40,Verifica stato fattura 1964,Non ho ricevuto la fattura relativa all'ordine 1964. Potete rinviarla?,Amministrazione,media
+224,Login non funzionante,"Il portale è lento e spesso va in timeout, potete verificare le performance?",Tecnico,media
+173,Sito web non carica,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+31,Richiesta fattura ordine 1009,Non ho ricevuto la fattura relativa all'ordine 1009. Potete rinviarla?,Amministrazione,bassa
+153,Sito web non carica,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+125,Problema pagamento ordine 8619,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 8619 (P.IVA e intestazione)?",Amministrazione,media
+295,Tempi di consegna ordine 1920,"Mi servono i tempi di consegna stimati per l'ordine 1920, potete aggiornarmi?",Commerciale,media
+256,Sito web non carica,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,bassa
+79,Sollecito pagamento fattura 5065,Non ho ricevuto la fattura relativa all'ordine 5065. Potete rinviarla?,Amministrazione,bassa
+102,Sollecito pagamento fattura 4585,Non ho ricevuto la fattura relativa all'ordine 4585. Potete rinviarla?,Amministrazione,bassa
+32,Problema pagamento ordine 6947,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 6947 (P.IVA e intestazione)?",Amministrazione,media
+353,Tempi di consegna ordine 7981,"Mi servono i tempi di consegna stimati per l'ordine 7981, potete aggiornarmi?",Commerciale,media
+269,Richiesta catalogo aggiornato,Vorrei cancellare urgentemente l'ordine 1100 entro oggi. Serve conferma immediata.,Commerciale,alta
+395,Modifica ordine in corso 6781,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,media
+74,Verifica stato fattura 3426,Richiedo la nota di credito per la fattura 3426 perché c'è una contestazione sull'importo.,Amministrazione,media
+321,Richiesta sconto per quantità,È possibile applicare uno sconto per un ordine di 50 pezzi del prodotto ABC667?,Commerciale,media
+141,App mobile in crash,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+6,Verifica stato fattura 1106,Richiedo la nota di credito per la fattura 1106 perché c'è una contestazione sull'importo.,Amministrazione,media
+46,Problema pagamento ordine 6559,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 6559 (P.IVA e intestazione)?",Amministrazione,media
+389,Informazioni su disponibilità prodotto ABC373,Il prodotto ABC373 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,bassa
+247,Database non risponde,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+228,Errore sistema ordini,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+370,Informazioni su disponibilità prodotto ABC922,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,bassa
+177,Timeout durante pagamento,"Il portale è lento e spesso va in timeout, potete verificare le performance?",Tecnico,media
+290,Tempi di consegna ordine 3419,Il prodotto ABC205 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+4,Problema pagamento ordine 9279,"La fattura dell'ordine 9279 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+19,Rimborso richiesto per ordine 4483,Il pagamento per l'ordine 4483 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+203,Sito web non carica,Il sistema restituisce errore 500 quando provo a confermare l'ordine 5708. È bloccante e urgente.,Tecnico,alta
+251,Database non risponde,"Il sito web non si carica da stamattina, ricevo timeout continui. Sembra down.",Tecnico,alta
+275,Richiesta catalogo aggiornato,Vorrei ricevere un preventivo per 100 unità del prodotto codice ABC379.,Commerciale,media
+64,Problema pagamento ordine 2127,Il pagamento per l'ordine 2127 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+249,Errore sistema ordini,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+302,Richiesta catalogo aggiornato,Il prodotto ABC636 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,bassa
+109,Problema pagamento ordine 6238,L'importo della fattura 6238 sembra errato: risultano 1233 euro invece di quanto previsto.,Amministrazione,media
+91,Sollecito pagamento fattura 5844,"La fattura dell'ordine 5844 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+234,Timeout durante pagamento,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+336,Richiesta catalogo aggiornato,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,bassa
+119,Verifica stato fattura 3977,L'importo della fattura 3977 sembra errato: risultano 3205 euro invece di quanto previsto.,Amministrazione,media
+221,Timeout durante pagamento,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+181,App mobile in crash,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+315,Modifica ordine in corso 3712,Devo modificare l'ordine 3712 aggiungendo altri 500 articoli. È possibile?,Commerciale,media
+374,Richiesta sconto per quantità,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,media
+381,Richiesta preventivo prodotto ABC142,Vorrei ricevere un preventivo per 200 unità del prodotto codice ABC142.,Commerciale,media
+240,Login non funzionante,Il sistema restituisce errore 500 quando provo a confermare l'ordine 6464. È bloccante e urgente.,Tecnico,alta
+76,Nota di credito per fattura 6794,"La fattura dell'ordine 6794 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+248,Database non risponde,Il sistema restituisce errore 500 quando provo a confermare l'ordine 2786. È bloccante e urgente.,Tecnico,alta
+111,Sollecito pagamento fattura 7678,Non ho ricevuto la fattura relativa all'ordine 7678. Potete rinviarla?,Amministrazione,bassa
+17,Verifica stato fattura 6313,Il pagamento per l'ordine 6313 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+67,Verifica stato fattura 2753,Richiedo la nota di credito per la fattura 2753 perché c'è una contestazione sull'importo.,Amministrazione,media
+154,Timeout durante pagamento,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+8,Nota di credito per fattura 7224,Richiedo la nota di credito per la fattura 7224 perché c'è una contestazione sull'importo.,Amministrazione,media
+20,Rimborso richiesto per ordine 3340,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 3340 (P.IVA e intestazione)?",Amministrazione,media
+138,Timeout durante pagamento,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,media
+356,Richiesta preventivo prodotto ABC625,Il prodotto ABC625 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+350,Modifica ordine in corso 2353,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,media
+132,Rimborso richiesto per ordine 8102,L'importo della fattura 8102 sembra errato: risultano 3866 euro invece di quanto previsto.,Amministrazione,media
+388,Tempi di consegna ordine 7070,Il prodotto ABC675 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+293,Modifica ordine in corso 6295,Vorrei ricevere un preventivo per 500 unità del prodotto codice ABC423.,Commerciale,media
+387,Modifica ordine in corso 6121,Il prodotto ABC426 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+298,Richiesta sconto per quantità,Il prodotto ABC929 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+61,Sollecito pagamento fattura 7484,Richiedo la nota di credito per la fattura 7484 perché c'è una contestazione sull'importo.,Amministrazione,media
+80,Verifica stato fattura 8711,Richiedo la nota di credito per la fattura 8711 perché c'è una contestazione sull'importo.,Amministrazione,media
+286,Informazioni su disponibilità prodotto ABC547,"Mi servono i tempi di consegna stimati per l'ordine 6928, potete aggiornarmi?",Commerciale,media
+306,Tempi di consegna ordine 7333,Vorrei ricevere un preventivo per 50 unità del prodotto codice ABC358.,Commerciale,media
+282,Modifica ordine in corso 6802,Vorrei ricevere un preventivo per 10 unità del prodotto codice ABC506.,Commerciale,media
+158,Sito web non carica,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,bassa
+110,Richiesta fattura ordine 7275,Il pagamento per l'ordine 7275 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+18,Rimborso richiesto per ordine 5386,Richiedo la nota di credito per la fattura 5386 perché c'è una contestazione sull'importo.,Amministrazione,media
+348,Modifica ordine in corso 8204,Vorrei cancellare urgentemente l'ordine 8204 entro oggi. Serve conferma immediata.,Commerciale,alta
+25,Verifica stato fattura 7252,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 7252 (P.IVA e intestazione)?",Amministrazione,media
+176,Errore 500 durante checkout,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+352,Modifica ordine in corso 6372,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,media
+333,Richiesta sconto per quantità,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,media
+168,Errore 500 durante checkout,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+246,Database non risponde,Il sistema restituisce errore 500 quando provo a confermare l'ordine 1858. È bloccante e urgente.,Tecnico,alta
+312,Richiesta preventivo prodotto ABC179,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,media
+146,Errore 500 durante checkout,Il sistema restituisce errore 500 quando provo a confermare l'ordine 5118. È bloccante e urgente.,Tecnico,alta
+259,Errore sistema ordini,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+178,Errore 500 durante checkout,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,alta
+120,Verifica stato fattura 8449,Il pagamento per l'ordine 8449 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+195,App mobile in crash,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+230,App mobile in crash,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,alta
+266,Timeout durante pagamento,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+219,Errore sistema ordini,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+308,Richiesta sconto per quantità,È possibile applicare uno sconto per un ordine di 50 pezzi del prodotto ABC672?,Commerciale,media
+37,Richiesta fattura ordine 7118,L'importo della fattura 7118 sembra errato: risultano 3798 euro invece di quanto previsto.,Amministrazione,bassa
+140,App mobile in crash,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+292,Richiesta catalogo aggiornato,"Mi servono i tempi di consegna stimati per l'ordine 9095, potete aggiornarmi?",Commerciale,media
+156,Errore 500 durante checkout,Il sistema restituisce errore 500 quando provo a confermare l'ordine 1878. È bloccante e urgente.,Tecnico,alta
+197,Timeout durante pagamento,Il sistema restituisce errore 500 quando provo a confermare l'ordine 3068. È bloccante e urgente.,Tecnico,alta
+285,Richiesta catalogo aggiornato,"Mi servono i tempi di consegna stimati per l'ordine 7636, potete aggiornarmi?",Commerciale,media
+60,Problema pagamento ordine 5272,Richiedo la nota di credito per la fattura 5272 perché c'è una contestazione sull'importo.,Amministrazione,media
+112,Rimborso richiesto per ordine 4388,Non ho ricevuto la fattura relativa all'ordine 4388. Potete rinviarla?,Amministrazione,media
+166,Login non funzionante,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+364,Richiesta preventivo prodotto ABC602,Il prodotto ABC602 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+7,Richiesta fattura ordine 3547,Non ho ricevuto la fattura relativa all'ordine 3547. Potete rinviarla?,Amministrazione,bassa
+334,Modifica ordine in corso 4963,Vorrei ricevere un preventivo per 500 unità del prodotto codice ABC247.,Commerciale,media
+276,Richiesta sconto per quantità,Vorrei cancellare urgentemente l'ordine 6655 entro oggi. Serve conferma immediata.,Commerciale,alta
+151,Database non risponde,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,alta
+11,Verifica stato fattura 2139,Non ho ricevuto la fattura relativa all'ordine 2139. Potete rinviarla?,Amministrazione,media
+193,Sito web non carica,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+104,Sollecito pagamento fattura 9702,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 9702 (P.IVA e intestazione)?",Amministrazione,bassa
+82,Verifica stato fattura 5564,"La fattura dell'ordine 5564 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+317,Tempi di consegna ordine 8355,È possibile applicare uno sconto per un ordine di 20 pezzi del prodotto ABC646?,Commerciale,media
+399,Modifica ordine in corso 6939,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,media
+376,Informazioni su disponibilità prodotto ABC256,Il prodotto ABC256 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,bassa
+209,Sito web non carica,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,bassa
+287,Tempi di consegna ordine 7560,Vorrei cancellare urgentemente l'ordine 7560 entro oggi. Serve conferma immediata.,Commerciale,alta
+169,App mobile in crash,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+354,Richiesta catalogo aggiornato,"Mi servono i tempi di consegna stimati per l'ordine 1693, potete aggiornarmi?",Commerciale,media
+90,Verifica stato fattura 5920,Il pagamento per l'ordine 5920 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+378,Tempi di consegna ordine 2292,Il prodotto ABC301 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+164,Errore sistema ordini,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+148,Timeout durante pagamento,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+229,Errore 500 durante checkout,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+93,Verifica stato fattura 5930,Richiedo la nota di credito per la fattura 5930 perché c'è una contestazione sull'importo.,Amministrazione,media
+70,Verifica stato fattura 7939,L'importo della fattura 7939 sembra errato: risultano 129 euro invece di quanto previsto.,Amministrazione,media
+124,Nota di credito per fattura 4908,L'importo della fattura 4908 sembra errato: risultano 1037 euro invece di quanto previsto.,Amministrazione,bassa
+97,Richiesta fattura ordine 5649,L'importo della fattura 5649 sembra errato: risultano 2845 euro invece di quanto previsto.,Amministrazione,bassa
+144,Errore 500 durante checkout,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+327,Tempi di consegna ordine 6493,È possibile applicare uno sconto per un ordine di 20 pezzi del prodotto ABC240?,Commerciale,media
+98,Problema pagamento ordine 6085,Non ho ricevuto la fattura relativa all'ordine 6085. Potete rinviarla?,Amministrazione,media
+239,Errore sistema ordini,Il sistema restituisce errore 500 quando provo a confermare l'ordine 4475. È bloccante e urgente.,Tecnico,alta
+69,Richiesta fattura ordine 5325,Non ho ricevuto la fattura relativa all'ordine 5325. Potete rinviarla?,Amministrazione,bassa
+24,Richiesta fattura ordine 3621,Il pagamento per l'ordine 3621 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+38,Nota di credito per fattura 4681,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 4681 (P.IVA e intestazione)?",Amministrazione,bassa
+145,Errore 500 durante checkout,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,alta
+123,Nota di credito per fattura 1508,L'importo della fattura 1508 sembra errato: risultano 266 euro invece di quanto previsto.,Amministrazione,bassa
+183,Errore sistema ordini,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+68,Rimborso richiesto per ordine 4450,"La fattura dell'ordine 4450 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+199,Errore sistema ordini,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+325,Richiesta preventivo prodotto ABC341,Devo modificare l'ordine 9224 aggiungendo altri 50 articoli. È possibile?,Commerciale,media
+220,Errore 500 durante checkout,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,alta
+318,Modifica ordine in corso 8684,"Mi servono i tempi di consegna stimati per l'ordine 8684, potete aggiornarmi?",Commerciale,media
+196,Sito web non carica,Il sistema restituisce errore 500 quando provo a confermare l'ordine 7246. È bloccante e urgente.,Tecnico,alta
+126,Nota di credito per fattura 2876,Non ho ricevuto la fattura relativa all'ordine 2876. Potete rinviarla?,Amministrazione,bassa
+147,Login non funzionante,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+372,Richiesta catalogo aggiornato,Vorrei ricevere un preventivo per 200 unità del prodotto codice ABC520.,Commerciale,media
+87,Richiesta fattura ordine 4114,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 4114 (P.IVA e intestazione)?",Amministrazione,bassa
+337,Modifica ordine in corso 9312,È possibile applicare uno sconto per un ordine di 200 pezzi del prodotto ABC667?,Commerciale,media
+341,Richiesta sconto per quantità,"Mi servono i tempi di consegna stimati per l'ordine 6772, potete aggiornarmi?",Commerciale,media
+338,Tempi di consegna ordine 8702,Devo modificare l'ordine 8702 aggiungendo altri 10 articoli. È possibile?,Commerciale,media
+355,Richiesta preventivo prodotto ABC910,Vorrei cancellare urgentemente l'ordine 5498 entro oggi. Serve conferma immediata.,Commerciale,alta
+335,Informazioni su disponibilità prodotto ABC684,Vorrei cancellare urgentemente l'ordine 6780 entro oggi. Serve conferma immediata.,Commerciale,alta
+303,Modifica ordine in corso 6962,È possibile applicare uno sconto per un ordine di 50 pezzi del prodotto ABC389?,Commerciale,media
+184,Database non risponde,Il sistema restituisce errore 500 quando provo a confermare l'ordine 4920. È bloccante e urgente.,Tecnico,alta
+204,Errore sistema ordini,Il sistema restituisce errore 500 quando provo a confermare l'ordine 2646. È bloccante e urgente.,Tecnico,alta
+284,Tempi di consegna ordine 7626,Vorrei ricevere un preventivo per 500 unità del prodotto codice ABC755.,Commerciale,media
+212,Login non funzionante,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+283,Richiesta catalogo aggiornato,"Mi servono i tempi di consegna stimati per l'ordine 8532, potete aggiornarmi?",Commerciale,media
+130,Richiesta fattura ordine 6688,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 6688 (P.IVA e intestazione)?",Amministrazione,bassa
+39,Richiesta fattura ordine 4770,"La fattura dell'ordine 4770 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+12,Sollecito pagamento fattura 4814,"La fattura dell'ordine 4814 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+326,Richiesta sconto per quantità,Vorrei cancellare urgentemente l'ordine 4678 entro oggi. Serve conferma immediata.,Commerciale,alta
+186,Database non risponde,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+223,App mobile in crash,"Il portale è lento e spesso va in timeout, potete verificare le performance?",Tecnico,alta
+113,Verifica stato fattura 7232,Il pagamento per l'ordine 7232 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+180,Login non funzionante,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+328,Richiesta sconto per quantità,"Mi servono i tempi di consegna stimati per l'ordine 8740, potete aggiornarmi?",Commerciale,media
+300,Richiesta sconto per quantità,Vorrei ricevere un preventivo per 10 unità del prodotto codice ABC930.,Commerciale,media
+118,Problema pagamento ordine 1444,Il pagamento per l'ordine 1444 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+369,Richiesta preventivo prodotto ABC909,Devo modificare l'ordine 3275 aggiungendo altri 20 articoli. È possibile?,Commerciale,media
+278,Informazioni su disponibilità prodotto ABC156,Devo modificare l'ordine 7475 aggiungendo altri 200 articoli. È possibile?,Commerciale,media
+385,Modifica ordine in corso 2195,"Mi servono i tempi di consegna stimati per l'ordine 2195, potete aggiornarmi?",Commerciale,media
+288,Richiesta preventivo prodotto ABC441,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,media
+363,Informazioni su disponibilità prodotto ABC820,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,bassa
+165,App mobile in crash,"Il portale è lento e spesso va in timeout, potete verificare le performance?",Tecnico,alta
+254,Timeout durante pagamento,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+137,Timeout durante pagamento,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,media
+155,Errore sistema ordini,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+200,App mobile in crash,Il sistema restituisce errore 500 quando provo a confermare l'ordine 5342. È bloccante e urgente.,Tecnico,alta
+198,Errore sistema ordini,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+393,Richiesta preventivo prodotto ABC415,Vorrei ricevere un preventivo per 100 unità del prodotto codice ABC415.,Commerciale,media
+3,Problema pagamento ordine 7912,L'importo della fattura 7912 sembra errato: risultano 867 euro invece di quanto previsto.,Amministrazione,media
+205,Errore 500 durante checkout,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+116,Rimborso richiesto per ordine 7371,L'importo della fattura 7371 sembra errato: risultano 3412 euro invece di quanto previsto.,Amministrazione,media
+235,Login non funzionante,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+238,Errore sistema ordini,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+27,Verifica stato fattura 5371,Il pagamento per l'ordine 5371 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+121,Rimborso richiesto per ordine 5133,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 5133 (P.IVA e intestazione)?",Amministrazione,media
+358,Richiesta preventivo prodotto ABC492,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,media
+225,Timeout durante pagamento,"Il portale è lento e spesso va in timeout, potete verificare le performance?",Tecnico,media
+361,Richiesta preventivo prodotto ABC385,Vorrei ricevere un preventivo per 500 unità del prodotto codice ABC385.,Commerciale,media
+379,Richiesta catalogo aggiornato,Vorrei cancellare urgentemente l'ordine 5961 entro oggi. Serve conferma immediata.,Commerciale,alta
+351,Richiesta preventivo prodotto ABC400,Vorrei ricevere un preventivo per 200 unità del prodotto codice ABC400.,Commerciale,media
+380,Informazioni su disponibilità prodotto ABC694,Vorrei cancellare urgentemente l'ordine 3762 entro oggi. Serve conferma immediata.,Commerciale,alta
+128,Richiesta fattura ordine 4249,"La fattura dell'ordine 4249 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+75,Rimborso richiesto per ordine 1653,Non ho ricevuto la fattura relativa all'ordine 1653. Potete rinviarla?,Amministrazione,media
+323,Richiesta preventivo prodotto ABC250,Il prodotto ABC250 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+30,Nota di credito per fattura 4258,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 4258 (P.IVA e intestazione)?",Amministrazione,bassa
+84,Verifica stato fattura 2889,Non ho ricevuto la fattura relativa all'ordine 2889. Potete rinviarla?,Amministrazione,media
+390,Richiesta catalogo aggiornato,"Mi servono i tempi di consegna stimati per l'ordine 2586, potete aggiornarmi?",Commerciale,media
+108,Verifica stato fattura 2269,Richiedo la nota di credito per la fattura 2269 perché c'è una contestazione sull'importo.,Amministrazione,media
+250,Sito web non carica,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+297,Modifica ordine in corso 2479,"Mi servono i tempi di consegna stimati per l'ordine 2479, potete aggiornarmi?",Commerciale,media
+134,Rimborso richiesto per ordine 9817,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 9817 (P.IVA e intestazione)?",Amministrazione,media
+245,Login non funzionante,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,bassa
+185,Sito web non carica,Il sistema restituisce errore 500 quando provo a confermare l'ordine 7684. È bloccante e urgente.,Tecnico,alta
+291,Informazioni su disponibilità prodotto ABC256,È possibile applicare uno sconto per un ordine di 200 pezzi del prodotto ABC256?,Commerciale,media
+45,Richiesta fattura ordine 1887,Il pagamento per l'ordine 1887 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+368,Richiesta preventivo prodotto ABC620,Il prodotto ABC620 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+66,Verifica stato fattura 5905,Non ho ricevuto la fattura relativa all'ordine 5905. Potete rinviarla?,Amministrazione,media
+86,Sollecito pagamento fattura 8149,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 8149 (P.IVA e intestazione)?",Amministrazione,bassa
+243,Errore sistema ordini,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+187,Sito web non carica,"Il sito web non si carica da stamattina, ricevo timeout continui. Sembra down.",Tecnico,alta
+160,Errore 500 durante checkout,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+13,Problema pagamento ordine 6977,"La fattura dell'ordine 6977 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+36,Rimborso richiesto per ordine 4295,"La fattura dell'ordine 4295 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+29,Rimborso richiesto per ordine 9317,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 9317 (P.IVA e intestazione)?",Amministrazione,media
+171,Database non risponde,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,alta
+143,Errore 500 durante checkout,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+319,Modifica ordine in corso 5616,Il prodotto ABC614 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+273,Richiesta catalogo aggiornato,Vorrei ricevere un preventivo per 10 unità del prodotto codice ABC259.,Commerciale,media
+222,Timeout durante pagamento,"Il sito web non si carica da stamattina, ricevo timeout continui. Sembra down.",Tecnico,alta
+96,Rimborso richiesto per ordine 9375,Non ho ricevuto la fattura relativa all'ordine 9375. Potete rinviarla?,Amministrazione,media
+52,Rimborso richiesto per ordine 7930,"La fattura dell'ordine 7930 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+241,Errore 500 durante checkout,"Il portale è lento e spesso va in timeout, potete verificare le performance?",Tecnico,alta
+299,Informazioni su disponibilità prodotto ABC587,Vorrei ricevere un preventivo per 200 unità del prodotto codice ABC587.,Commerciale,media
+305,Richiesta catalogo aggiornato,Vorrei cancellare urgentemente l'ordine 6482 entro oggi. Serve conferma immediata.,Commerciale,alta
+179,Timeout durante pagamento,Il sistema restituisce errore 500 quando provo a confermare l'ordine 2899. È bloccante e urgente.,Tecnico,alta
+42,Sollecito pagamento fattura 3167,L'importo della fattura 3167 sembra errato: risultano 4820 euro invece di quanto previsto.,Amministrazione,bassa
+311,Informazioni su disponibilità prodotto ABC449,Il prodotto ABC449 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,bassa
+207,Database non risponde,"Il portale è lento e spesso va in timeout, potete verificare le performance?",Tecnico,alta
+255,App mobile in crash,"Il portale è lento e spesso va in timeout, potete verificare le performance?",Tecnico,alta
+332,Richiesta preventivo prodotto ABC912,Vorrei ricevere un preventivo per 500 unità del prodotto codice ABC912.,Commerciale,media
+5,Nota di credito per fattura 9928,Richiedo la nota di credito per la fattura 9928 perché c'è una contestazione sull'importo.,Amministrazione,media
+257,Errore 500 durante checkout,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+359,Tempi di consegna ordine 3513,"Mi servono i tempi di consegna stimati per l'ordine 3513, potete aggiornarmi?",Commerciale,media
+101,Richiesta fattura ordine 4997,Il pagamento per l'ordine 4997 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+227,App mobile in crash,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+342,Richiesta preventivo prodotto ABC286,Vorrei cancellare urgentemente l'ordine 8840 entro oggi. Serve conferma immediata.,Commerciale,alta
+214,Timeout durante pagamento,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+172,Database non risponde,Il sistema restituisce errore 500 quando provo a confermare l'ordine 1423. È bloccante e urgente.,Tecnico,alta
+99,Sollecito pagamento fattura 1757,Il pagamento per l'ordine 1757 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+216,Timeout durante pagamento,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,media
+62,Richiesta fattura ordine 2188,Non ho ricevuto la fattura relativa all'ordine 2188. Potete rinviarla?,Amministrazione,bassa
+48,Richiesta fattura ordine 5092,Non ho ricevuto la fattura relativa all'ordine 5092. Potete rinviarla?,Amministrazione,bassa
+33,Richiesta fattura ordine 2290,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 2290 (P.IVA e intestazione)?",Amministrazione,bassa
+268,Tempi di consegna ordine 5477,Devo modificare l'ordine 5477 aggiungendo altri 500 articoli. È possibile?,Commerciale,media
+201,Sito web non carica,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,bassa
+357,Informazioni su disponibilità prodotto ABC229,È possibile applicare uno sconto per un ordine di 10 pezzi del prodotto ABC229?,Commerciale,media
+28,Nota di credito per fattura 3591,L'importo della fattura 3591 sembra errato: risultano 2257 euro invece di quanto previsto.,Amministrazione,bassa
+313,Richiesta sconto per quantità,Devo modificare l'ordine 9843 aggiungendo altri 500 articoli. È possibile?,Commerciale,media
+231,Errore sistema ordini,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,media
+261,Errore 500 durante checkout,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+289,Tempi di consegna ordine 2868,Devo modificare l'ordine 2868 aggiungendo altri 200 articoli. È possibile?,Commerciale,media
+163,Errore 500 durante checkout,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+371,Richiesta sconto per quantità,Vorrei cancellare urgentemente l'ordine 2412 entro oggi. Serve conferma immediata.,Commerciale,alta
+139,Database non risponde,Il sistema restituisce errore 500 quando provo a confermare l'ordine 6576. È bloccante e urgente.,Tecnico,alta
+63,Problema pagamento ordine 9808,Richiedo la nota di credito per la fattura 9808 perché c'è una contestazione sull'importo.,Amministrazione,media
+136,Database non risponde,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+129,Nota di credito per fattura 5941,Non ho ricevuto la fattura relativa all'ordine 5941. Potete rinviarla?,Amministrazione,bassa
+9,Richiesta fattura ordine 1711,Il pagamento per l'ordine 1711 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+65,Richiesta fattura ordine 9900,"La fattura dell'ordine 9900 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+301,Informazioni su disponibilità prodotto ABC276,Vorrei cancellare urgentemente l'ordine 9266 entro oggi. Serve conferma immediata.,Commerciale,alta
+15,Problema pagamento ordine 3803,Il pagamento per l'ordine 3803 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+157,Database non risponde,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+41,Problema pagamento ordine 9423,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 9423 (P.IVA e intestazione)?",Amministrazione,media
+367,Richiesta sconto per quantità,Vorrei cancellare urgentemente l'ordine 5757 entro oggi. Serve conferma immediata.,Commerciale,alta
+324,Richiesta preventivo prodotto ABC127,"Mi servono i tempi di consegna stimati per l'ordine 8391, potete aggiornarmi?",Commerciale,media
+217,Login non funzionante,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+280,Informazioni su disponibilità prodotto ABC609,Il prodotto ABC609 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,bassa
+347,Modifica ordine in corso 5476,"Mi servono i tempi di consegna stimati per l'ordine 5476, potete aggiornarmi?",Commerciale,media
+237,Errore sistema ordini,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+208,Sito web non carica,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+213,Database non risponde,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,alta
+296,Tempi di consegna ordine 8404,Vorrei ricevere un preventivo per 10 unità del prodotto codice ABC158.,Commerciale,media
+365,Richiesta preventivo prodotto ABC276,È possibile applicare uno sconto per un ordine di 100 pezzi del prodotto ABC276?,Commerciale,media
+252,Database non risponde,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+391,Richiesta catalogo aggiornato,Vorrei cancellare urgentemente l'ordine 5067 entro oggi. Serve conferma immediata.,Commerciale,alta
+366,Richiesta catalogo aggiornato,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,bassa
+304,Richiesta sconto per quantità,Vorrei cancellare urgentemente l'ordine 6543 entro oggi. Serve conferma immediata.,Commerciale,alta
+270,Richiesta preventivo prodotto ABC245,Vorrei cancellare urgentemente l'ordine 7566 entro oggi. Serve conferma immediata.,Commerciale,alta
+202,Login non funzionante,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+162,App mobile in crash,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+44,Sollecito pagamento fattura 8062,"La fattura dell'ordine 8062 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+218,App mobile in crash,Il sistema restituisce errore 500 quando provo a confermare l'ordine 4115. È bloccante e urgente.,Tecnico,alta
+191,Timeout durante pagamento,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+310,Tempi di consegna ordine 7937,Devo modificare l'ordine 7937 aggiungendo altri 200 articoli. È possibile?,Commerciale,media
+260,Timeout durante pagamento,"Il sito web non si carica da stamattina, ricevo timeout continui. Sembra down.",Tecnico,alta
+106,Rimborso richiesto per ordine 8777,Richiedo la nota di credito per la fattura 8777 perché c'è una contestazione sull'importo.,Amministrazione,media
+54,Richiesta fattura ordine 9883,Non ho ricevuto la fattura relativa all'ordine 9883. Potete rinviarla?,Amministrazione,bassa
+2,Richiesta fattura ordine 3286,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 3286 (P.IVA e intestazione)?",Amministrazione,bassa
+50,Richiesta fattura ordine 8956,L'importo della fattura 8956 sembra errato: risultano 3385 euro invece di quanto previsto.,Amministrazione,bassa
+81,Sollecito pagamento fattura 4728,Richiedo la nota di credito per la fattura 4728 perché c'è una contestazione sull'importo.,Amministrazione,media
+206,Database non risponde,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+35,Problema pagamento ordine 5342,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 5342 (P.IVA e intestazione)?",Amministrazione,media
+264,Login non funzionante,"Il portale è lento e spesso va in timeout, potete verificare le performance?",Tecnico,media
+92,Nota di credito per fattura 7211,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 7211 (P.IVA e intestazione)?",Amministrazione,bassa
+340,Informazioni su disponibilità prodotto ABC852,Vorrei ricevere un preventivo per 200 unità del prodotto codice ABC852.,Commerciale,media
+53,Problema pagamento ordine 8973,Non ho ricevuto la fattura relativa all'ordine 8973. Potete rinviarla?,Amministrazione,media
+346,Richiesta sconto per quantità,Devo modificare l'ordine 5687 aggiungendo altri 50 articoli. È possibile?,Commerciale,media
+265,Errore 500 durante checkout,Il sistema restituisce errore 500 quando provo a confermare l'ordine 2773. È bloccante e urgente.,Tecnico,alta
+242,Timeout durante pagamento,"Il sito web non si carica da stamattina, ricevo timeout continui. Sembra down.",Tecnico,alta
+14,Nota di credito per fattura 5374,"La fattura dell'ordine 5374 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+316,Richiesta sconto per quantità,È possibile applicare uno sconto per un ordine di 100 pezzi del prodotto ABC725?,Commerciale,media
+89,Rimborso richiesto per ordine 2146,Non ho ricevuto la fattura relativa all'ordine 2146. Potete rinviarla?,Amministrazione,media
+274,Modifica ordine in corso 2336,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,media
+167,Errore sistema ordini,Il sistema restituisce errore 500 quando provo a confermare l'ordine 3441. È bloccante e urgente.,Tecnico,alta
+329,Richiesta preventivo prodotto ABC105,Devo modificare l'ordine 8349 aggiungendo altri 200 articoli. È possibile?,Commerciale,media
+394,Informazioni su disponibilità prodotto ABC568,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,bassa
+135,Timeout durante pagamento,Il sistema restituisce errore 500 quando provo a confermare l'ordine 5397. È bloccante e urgente.,Tecnico,alta
+307,Informazioni su disponibilità prodotto ABC417,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,bassa
+384,Tempi di consegna ordine 5949,"Mi servono i tempi di consegna stimati per l'ordine 5949, potete aggiornarmi?",Commerciale,media
+320,Richiesta preventivo prodotto ABC241,Vorrei cancellare urgentemente l'ordine 4271 entro oggi. Serve conferma immediata.,Commerciale,alta
+244,Timeout durante pagamento,"Il portale è lento e spesso va in timeout, potete verificare le performance?",Tecnico,media
+55,Problema pagamento ordine 8811,Non ho ricevuto la fattura relativa all'ordine 8811. Potete rinviarla?,Amministrazione,media
+51,Sollecito pagamento fattura 7209,Richiedo la nota di credito per la fattura 7209 perché c'è una contestazione sull'importo.,Amministrazione,media
+175,Sito web non carica,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,bassa
+190,Errore 500 durante checkout,"Il portale è lento e spesso va in timeout, potete verificare le performance?",Tecnico,alta
+398,Richiesta catalogo aggiornato,Il prodotto ABC152 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,bassa
+188,Login non funzionante,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+170,Sito web non carica,Il sistema restituisce errore 500 quando provo a confermare l'ordine 5460. È bloccante e urgente.,Tecnico,alta
+59,Nota di credito per fattura 7868,Richiedo la nota di credito per la fattura 7868 perché c'è una contestazione sull'importo.,Amministrazione,media
+49,Problema pagamento ordine 9856,Il pagamento per l'ordine 9856 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+345,Richiesta sconto per quantità,Il prodotto ABC359 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+236,Errore sistema ordini,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+253,Errore 500 durante checkout,L'app mobile crasha quando apro lo storico ordini. È un bug che impedisce l'uso.,Tecnico,alta
+22,Nota di credito per fattura 7543,Il pagamento per l'ordine 7543 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+314,Informazioni su disponibilità prodotto ABC485,Il prodotto ABC485 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,bassa
+161,Database non risponde,Il sistema restituisce errore 500 quando provo a confermare l'ordine 2330. È bloccante e urgente.,Tecnico,alta
+277,Richiesta preventivo prodotto ABC783,Il prodotto ABC783 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+192,Sito web non carica,"Non riesco ad accedere: login non funzionante, password corretta ma il sistema rifiuta l'accesso.",Tecnico,bassa
+294,Tempi di consegna ordine 8682,Potete inviarmi il catalogo aggiornato e le offerte attuali? Grazie.,Commerciale,media
+344,Richiesta catalogo aggiornato,"Mi servono i tempi di consegna stimati per l'ordine 4268, potete aggiornarmi?",Commerciale,media
+258,Login non funzionante,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+309,Richiesta preventivo prodotto ABC786,Vorrei cancellare urgentemente l'ordine 6381 entro oggi. Serve conferma immediata.,Commerciale,alta
+150,App mobile in crash,Database non risponde e le pagine restano in caricamento. Problema critico.,Tecnico,alta
+131,Sollecito pagamento fattura 6590,Non ho ricevuto la fattura relativa all'ordine 6590. Potete rinviarla?,Amministrazione,bassa
+152,Errore sistema ordini,"Il portale è lento e spesso va in timeout, potete verificare le performance?",Tecnico,media
+360,Tempi di consegna ordine 2259,"Mi servono i tempi di consegna stimati per l'ordine 2259, potete aggiornarmi?",Commerciale,media
+100,Sollecito pagamento fattura 4185,Il pagamento per l'ordine 4185 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+373,Modifica ordine in corso 3053,"Mi servono i tempi di consegna stimati per l'ordine 3053, potete aggiornarmi?",Commerciale,media
+88,Verifica stato fattura 9821,Il pagamento per l'ordine 9821 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+331,Richiesta preventivo prodotto ABC408,Il prodotto ABC408 è disponibile? Avrei bisogno di informazioni su prezzi e condizioni di vendita.,Commerciale,media
+215,Timeout durante pagamento,Durante il checkout compare un errore e non posso completare l'acquisto. Impossibile procedere.,Tecnico,alta
+122,Rimborso richiesto per ordine 1853,Non ho ricevuto la fattura relativa all'ordine 1853. Potete rinviarla?,Amministrazione,media
+400,Informazioni su disponibilità prodotto ABC386,Vorrei ricevere un preventivo per 200 unità del prodotto codice ABC386.,Commerciale,media
+21,Sollecito pagamento fattura 9830,"Gentilmente, potete aggiornare i dati fiscali associati all'ordine 9830 (P.IVA e intestazione)?",Amministrazione,bassa
+189,Errore 500 durante checkout,"Il portale è lento e spesso va in timeout, potete verificare le performance?",Tecnico,alta
+72,Richiesta fattura ordine 8007,"La fattura dell'ordine 8007 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
+107,Verifica stato fattura 9540,Il pagamento per l'ordine 9540 risulta duplicato. Chiedo verifica e rimborso se necessario.,Amministrazione,media
+271,Modifica ordine in corso 9691,Devo modificare l'ordine 9691 aggiungendo altri 20 articoli. È possibile?,Commerciale,media
+349,Tempi di consegna ordine 9151,È possibile applicare uno sconto per un ordine di 50 pezzi del prodotto ABC916?,Commerciale,media
+103,Sollecito pagamento fattura 5082,"La fattura dell'ordine 5082 risulta scaduta, serve sollecito immediato e aggiornamento stato.",Amministrazione,alta
